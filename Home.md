@@ -1,14 +1,29 @@
 # TG1
-Cenário de negócio, concepção do sistema e modelo de caso de uso 
+## Cenário de negócio, concepção do sistema e modelo de caso de uso 
 
 Cenário de negócio / Concepção: 
-## 1. O problema ou oportunidade percebida;
- Problema de reunir informações em relação a eventos em um só lugar.
-## 2. A razão ou justificativa para esta demanda; 
- Os usuários seriam as pessoas que querem criar eventos e as pessoas que querem participar de tais eventos.
-## 3. A descrição sucinta do produto de software que será produzido; 
- Um sistema que permite a criação de um “Evento”, facilitando o compartilhamento de informações e forma de inscrição para os participantes. 
-## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto; 
-
-## 5. Identifique os principais critérios de qualidade para o produto.
+### 1. O problema ou oportunidade percebida;
+ Oportunidade de disponibilizar uma plataforma que reúne informações de diversas competições.
+### 2. A razão ou justificativa para esta demanda; 
+ O motivo para essa demanda é a busca por um meio que facilite a experiência para o organizador e para o participante.
+### 3. A descrição sucinta do produto de software que será produzido; 
+ Um sistema que permite a divulgação dos dados de eventos, como descrição, forma de inscrição, data e local. O sistema também comunica para os usuários possíveis atualizações e novos torneios. 
+### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto; 
+ Os clientes são as pessoas que querem organizar os eventos e os usuários são as pessoas que querem participar desses eventos.
+### 5. Identifique os principais critérios de qualidade para o produto.
  Organização e clareza das informações.
+
+## Modelo de caso de uso:
+###1. Identificar casos de uso de negócio por ator (cumprir metas do usuário); 
+ Atores: Organizador; Usuário.
+ Organizador(Ator Pai): Logar no Sistema; Criar Torneio; Editar Torneio; Fechar Torneio. 
+ Usuário(Ator Filho): Logar no Sistema; Realizar Inscrição; Acompanhar Torneios.
+###2. Descrever os casos de uso de forma resumida; 
+ Logar no Sistema: Realiza o login no sistema(nome/ telefone/ email), para obter acesso à seus eventos e/ou inscrições
+ Criar Torneio: Cria um novo torneio, classificado por data, local e categoria. Também apresenta um texto descritivo.
+ Editar Torneio: Edita as informações do torneio escolhido.
+ Fechar Torneio: Marca o evento como encerrado, tirando-o da visualização de eventos disponíveis.
+ Realizar Inscrição: Realiza a inscrição no evento escolhido (dados pessoais, tipos de torneios)
+ Acompanhar Torneios: Permite acompanhar os torneios em andamento dos quais está inscrito.
+###3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
+###4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
