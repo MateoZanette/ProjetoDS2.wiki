@@ -17,3 +17,4 @@ Cenário de negócio / Concepção:
 ## 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto; 
 
 ## 5. Identifique os principais critérios de qualidade para o produto.
+ Organização e clareza das informações
