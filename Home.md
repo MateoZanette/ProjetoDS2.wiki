@@ -3,7 +3,7 @@ Cenário de negócio, concepção do sistema e modelo de caso de uso
 
 Cenário de negócio / Concepção: 
 ## 1. O problema ou oportunidade percebida;
- Oportunidade de reunir informações em relação a competições em um só lugar.
+ Problema de reunir informações em relação a eventos em um só lugar.
 ## 2. A razão ou justificativa para esta demanda; 
  Os usuários seriam as pessoas que querem criar eventos e as pessoas que querem participar de tais eventos.
 ## 3. A descrição sucinta do produto de software que será produzido; 
