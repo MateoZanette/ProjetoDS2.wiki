@@ -1,7 +1,7 @@
 ## Membros:
-Anshu Li
-Mariana Okamoto
-Mateo Zanette 10417980
+* Anshu Li
+* Mariana Okamoto
+* Mateo Zanette 10417980
 
 
 # TG1
