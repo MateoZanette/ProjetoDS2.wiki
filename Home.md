@@ -2,7 +2,7 @@
 * Anshu Li 10417673
 * Mariana Okamoto 10418069
 * Mateo Zanette 10417980
-* Karina Jin Ah Kim 
+* Karina Jin Ah Kim 10418282
 
 
 # TG1
@@ -39,7 +39,8 @@ Cenário de negócio / Concepção:
 * O sistema pede para selecionar a categoria
 * O organizador escolhe a categoria do torneio.
 * O sistema cria esse torneio e pede para adicionar as informações sobre o torneio
-* O organizador adiciona a descrição, escolhe o local do torneio, escolhe as datas e horários do torneio.(Um dia ou vários dias, período de tempo） e outras informações relativas ao torneio.）
+* O organizador adiciona a descrição, es
+colhe o local do torneio, escolhe as datas e horários do torneio.(Um dia ou vários dias, período de tempo） e outras informações relativas ao torneio.）
 * O sistema pede a confirmação do usuário.
 * O organizador confirma a criação do torneio.
 * O sistema grava os dados e exibe o torneio como “aberto” para a visualização dos usuários.
