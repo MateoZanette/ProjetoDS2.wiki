@@ -34,7 +34,7 @@ Cenário de negócio / Concepção:
 *  Acompanhar Torneios: Permite acompanhar os torneios em andamento dos quais está inscrito.
 ### 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
 * Pré Condição: O organizador precisa estar logado.
-*Fluxo Principal:
+* Fluxo Principal:
 * O organizador cria um novo torneio.
 * O sistema pede para selecionar a categoria
 * O organizador escolhe a categoria do torneio.
