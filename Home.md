@@ -23,8 +23,8 @@ Cenário de negócio / Concepção:
 ## Modelo de caso de uso:
 ### 1. Identificar casos de uso de negócio por ator (cumprir metas do usuário); 
 *  Atores: Organizador; Usuário.
-*  Organizador(Ator Pai): Logar no Sistema; Criar Torneio; Editar Torneio; Fechar Torneio. 
-*  Usuário(Ator Filho): Logar no Sistema; Realizar Inscrição; Acompanhar Torneios.
+*  Organizador(Ator Filho): Logar no Sistema; Criar Torneio; Editar Torneio; Fechar Torneio. 
+*  Usuário(Ator Pai): Logar no Sistema; Realizar Inscrição; Acompanhar Torneios.
 ### 2. Descrever os casos de uso de forma resumida; 
 *  Logar no Sistema: Realiza o login no sistema(nome/ telefone/ email), para obter acesso à seus eventos e/ou inscrições
 *  Criar Torneio: Cria um novo torneio, classificado por data, local e categoria. Também apresenta um texto descritivo.
