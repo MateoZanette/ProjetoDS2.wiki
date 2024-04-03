@@ -43,6 +43,8 @@ Cenário de negócio / Concepção:
 1. Pontos de Inclusão: Logar no sistema.
 1. Pontos de Extensão  
 
+***
+
 1. Fluxo Principal:
 1.  O organizador cria um novo torneio.
 1.  O sistema pede para selecionar a categoria
