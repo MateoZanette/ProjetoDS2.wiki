@@ -33,18 +33,27 @@ Cenário de negócio / Concepção:
 *  Realizar Inscrição: Realiza a inscrição no evento escolhido (dados pessoais, tipos de torneios)
 *  Acompanhar Torneios: Permite acompanhar os torneios em andamento dos quais está inscrito.
 ### 3. Descrever 1 caso de uso crítico/mais importante do sistema de forma completa; 
-* Pré Condição: O organizador precisa estar logado.
-* Fluxo Principal:
-* O organizador cria um novo torneio.
-* O sistema pede para selecionar a categoria
-* O organizador escolhe a categoria do torneio.
-* O sistema cria esse torneio e pede para adicionar as informações sobre o torneio
-* O organizador adiciona a descrição, es
-colhe o local do torneio, escolhe as datas e horários do torneio.(Um dia ou vários dias, período de tempo） e outras informações relativas ao torneio.）
-* O sistema pede a confirmação do usuário.
-* O organizador confirma a criação do torneio.
-* O sistema grava os dados e exibe o torneio como “aberto” para a visualização dos usuários.
-* O sistema encerra o caso de uso
+
+1. Identificador: A1.
+1. Nome: Criar Torneio.
+1. Atores: Organizador.
+1. Sumário: O sistema deve permitir o organizador criar um torneio visiveil para todos com as informações que colocou.
+1. Pré-condição: O organizador deve estar logado.
+1. Pós-condição: O torneio é criado e pode ser visualizado por todos.
+1. Pontos de Inclusão: Logar no sistema.
+1. Pontos de Extensão  
+
+1. Fluxo Principal:
+1.  O organizador cria um novo torneio.
+1.  O sistema pede para selecionar a categoria
+1.  O organizador escolhe a categoria do torneio.
+1.  O sistema cria esse torneio e pede para adicionar as informações sobre o torneio
+1.  O organizador adiciona a descrição, es
+1. colhe o local do torneio, escolhe as datas e horários do torneio.(Um dia ou vários dias, período de tempo） e outras informações relativas ao torneio.）
+1.  O sistema pede a confirmação do usuário.
+1.  O organizador confirma a criação do torneio.
+1.  O sistema grava os dados e exibe o torneio como “aberto” para a visualização dos usuários.
+1.  O sistema encerra o caso de uso
 
 ### 4. Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1. 
 ![Sistema_de_Torneios](https://github.com/LimitForm1/ProjetoDS2/assets/126169000/024807df-fd39-4884-9776-f7d35a816c73)
